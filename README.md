@@ -46,4 +46,4 @@ Webots R2025a, Python 3, e-puck robot.
 Conveyor control in Ladder and GRAFCET on an S7-1500: `conveyor-automation` (add the link to your repository here).
 
 ## Author
-Abdelillah, automation engineering student. (Edit this line as you like.)
+Abdelillah BELHAOUARI, automation engineering student.
