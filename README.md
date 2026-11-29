@@ -43,7 +43,7 @@ Remember: save the world and the code before pressing Reset.
 Webots R2025a, Python 3, e-puck robot.
 
 ## See also
-Conveyor control in Ladder and GRAFCET on an S7-1500: `conveyor-automation` (add the link to your repository here).
+Conveyor control in Ladder and GRAFCET on an S7-1500: `conveyor-automation` https://github.com/Abdelillah-BELHAOUARI/conveyor_automation
 
 ## Author
 Abdelillah BELHAOUARI, automation engineering student.
